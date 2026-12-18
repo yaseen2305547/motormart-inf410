@@ -9,8 +9,8 @@ class MotorMartVehicle(models.Model):
 
     name = fields.Char(string='Model', required=True)
     make = fields.Char(required=True)
-    year_from = fields.Integer(required=True, default=2015)
-    year_to = fields.Integer(required=True, default=2025)
+    year_from = fields.Integer(required=True, default=2015, aggregator=None)
+    year_to = fields.Integer(required=True, default=2025, aggregator=None)
     body_type = fields.Selection([
         ('sedan', 'Sedan'),
         ('hatchback', 'Hatchback'),

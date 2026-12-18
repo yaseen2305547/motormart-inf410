@@ -1,6 +1,6 @@
 {
     'name': 'MotorMart Auto Parts',
-    'version': '20.0.1.2.0',
+    'version': '20.0.1.2.1',
     'category': 'Website/eCommerce',
     'summary': 'Vehicle fitment, and Parts Finder',
     'description': """
